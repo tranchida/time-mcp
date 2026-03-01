@@ -1,0 +1,31 @@
+target/
+bin/
+*.class
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.restore
+release.properties
+dependency-reduced-pom.xml
+build.log
+.incremental
+.polyglot.pom.tycho
+
+# IDEs
+.settings/
+.project
+.classpath
+.factorypath
+.idea/
+*.iml
+*.iws
+.vscode/
+
+# Quarkus
+.quarkus/
